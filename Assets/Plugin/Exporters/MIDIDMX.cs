@@ -50,9 +50,14 @@ public class MIDIDMX : IExporter
         ChangeToBank5 = 5,
         ChangeToBank6 = 6,
         ChangeToBank7 = 7,
+        ChangeToBank8 = 8,
+        ChangeToBank9 = 9,
+        ChangeToBank10 = 10,
+        ChangeToBank11 = 11,
+        ChangeToBank12 = 12,
     }
 
-    const int maxChannels = 16384;
+    const int maxChannels = 256 * 256;
     public EquationNumber channelsPerUpdate = 100 /* 1024 / 8 */; //KEEP THIS AT 100 until VRC fixes their buffers :)
     public EquationNumber idleScanChannels = 10; //How many channels to send at a time during idle scans. Keep this low so we have bandwidth for actively changing channels.
 
@@ -298,7 +303,7 @@ public class MIDIDMX : IExporter
     {
         bankStatus = bank;
 
-        Mathf.Clamp(bank, (int)ControlCode.ChangeToBank0, (int)ControlCode.ChangeToBank7);
+        Mathf.Clamp(bank, (int)ControlCode.ChangeToBank0, (int)ControlCode.ChangeToBank12);
 
         SendMidiControl(15, (ControlCode)bank);
         midiUpdates++;
