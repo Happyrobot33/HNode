@@ -34,6 +34,7 @@
   <Project Path="UniTask.TextMeshPro.csproj" />
   <Project Path="Klak.Spout.Runtime.csproj" />
   <Project Path="Unity.ShaderGraph.Utilities.csproj" />
+  <Project Path="HNode.ArtNetOutput.csproj" />
   <Project Path="Klak.Spout.Editor.csproj" />
   <Project Path="Tayx.Graphy.Editor.csproj" />
   <Project Path="Unity.RenderPipeline.Universal.ShaderLibrary.csproj" />
