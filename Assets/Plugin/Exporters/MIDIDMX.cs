@@ -404,6 +404,9 @@ public class MIDIDMX : IExporter
         string localPath = Path.Join(_userFolder, ".config"); // Assume XDG defaults
         string localLowPath = Path.Join(_userFolder, ".local", "share"); // Assume XDG defaults
 
+#else
+        string localPath = "";
+        string localLowPath = "";
 #endif
 
         // path + "\\..\\LocalLow\\VRChat\\VRChat"
