@@ -55,6 +55,25 @@ public class MIDIDMX : IExporter
         ChangeToBank10 = 10,
         ChangeToBank11 = 11,
         ChangeToBank12 = 12,
+        ChangeToBank13 = 13,
+        ChangeToBank14 = 14,
+        ChangeToBank15 = 15,
+        ChangeToBank16 = 16,
+        ChangeToBank17 = 17,
+        ChangeToBank18 = 18,
+        ChangeToBank19 = 19,
+        ChangeToBank20 = 20,
+        ChangeToBank21 = 21,
+        ChangeToBank22 = 22,
+        ChangeToBank23 = 23,
+        ChangeToBank24 = 24,
+        ChangeToBank25 = 25,
+        ChangeToBank26 = 26,
+        ChangeToBank27 = 27,
+        ChangeToBank28 = 28,
+        ChangeToBank29 = 29,
+        ChangeToBank30 = 30,
+        ChangeToBank31 = 31,
     }
 
     const int maxChannels = 256 * 256;
@@ -304,7 +323,7 @@ public class MIDIDMX : IExporter
     {
         bankStatus = bank;
 
-        Mathf.Clamp(bank, (int)ControlCode.ChangeToBank0, (int)ControlCode.ChangeToBank12);
+        Mathf.Clamp(bank, (int)ControlCode.ChangeToBank0, (int)ControlCode.ChangeToBank31);
 
         SendMidiControl(15, (ControlCode)bank);
         midiUpdates++;
