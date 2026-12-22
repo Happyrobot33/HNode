@@ -42,6 +42,7 @@ public class MIDIDMX : IExporter
         KnockFinish = 107,
         Watchdog = 127,
         Clear = 100,
+        EndSession = 126,
         ChangeToBank0 = 0,
         ChangeToBank1 = 1,
         ChangeToBank2 = 2,
@@ -235,6 +236,8 @@ public class MIDIDMX : IExporter
     /// </summary>
     public void Deconstruct()
     {
+        SendMidiControl(15, ControlCode.EndSession);
+
         midiOutput?.Dispose();
         logStream?.Close();
         logStream = null;
